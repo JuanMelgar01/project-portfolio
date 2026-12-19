@@ -17,8 +17,6 @@ El catálogo obtiene sus datos de **The Movie Database (TMDB)** y permite explor
 
 ## 📸 Capturas de pantalla
 
-> Las imágenes se incorporarán en esta sección.
-
 | Inicio | Detalle de película |
 |:---:|:---:|
 | ![Inicio de DAWFlix](screenshots/inicio_dawflix.png) | ![Detalle de película](screenshots/detalle-pelicula.png) |
