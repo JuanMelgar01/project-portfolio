@@ -21,7 +21,7 @@ El catálogo obtiene sus datos de **The Movie Database (TMDB)** y permite explor
 
 | Inicio | Detalle de película |
 |:---:|:---:|
-| ![Inicio de DAWFlix](screenshots/inicio.png) | ![Detalle de película](screenshots/detalle-pelicula.png) |
+| ![Inicio de DAWFlix](screenshots/inicio_dawflix.png) | ![Detalle de película](screenshots/detalle-pelicula.png) |
 
 | Búsqueda | Favoritos |
 |:---:|:---:|
